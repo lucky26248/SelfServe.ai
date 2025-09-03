@@ -1,5 +1,9 @@
 package SelfSens.SelfSens.dto;
 
+<<<<<<< HEAD
+=======
+import SelfSens.SelfSens.entities.ProfileDetails;
+>>>>>>> sweeger_setup
 import com.fasterxml.jackson.annotation.JsonInclude;
 import org.springframework.http.HttpStatus;
 

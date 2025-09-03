@@ -18,8 +18,12 @@ public class AiServiceFactory {
     
     private final EnvironmentConfig environmentConfig;
     private final Map<String, AiModelService> aiServices;
+<<<<<<< HEAD
     @Autowired
      private RestTemplate restTemplate;
+=======
+    
+>>>>>>> sweeger_setup
     @Autowired
     public AiServiceFactory(
             EnvironmentConfig environmentConfig,
